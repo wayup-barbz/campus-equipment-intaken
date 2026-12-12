@@ -2,7 +2,7 @@ name: Equipment request
 description: Request equipment for a campus activity.
 title: "[Equipment] "
 body:
-  - type: dropdown
+ - type: dropdown
     id: equipment
     attributes:
       label: Equipment needed
