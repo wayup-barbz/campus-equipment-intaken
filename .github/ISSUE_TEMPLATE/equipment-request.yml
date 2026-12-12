@@ -2,22 +2,28 @@ name: Equipment request
 description: Request equipment for a campus activity.
 title: "[Equipment] "
 body:
- - type: dropdown
+  - type: dropdown
     id: equipment
     attributes:
       label: Equipment needed
-      options: [Projector, Camera, Microphone]
+      options:
+        - Projector
+        - Camera
+        - Microphone
     validations:
       required: true
-    - type: input
-      id: pickup-date
-      attributes:
-        label: Pickup date
-      validations:
-        required: true
-    - type: textarea
-      id: purpose
-      attributes:
-        label: What will you use it for?
-      validations:
-        required: true
+
+  - type: input
+    id: pickup-date
+    attributes:
+      label: Pickup date
+      placeholder: "Example: 2027-01-14"
+    validations:
+      required: true
+
+  - type: textarea
+    id: purpose
+    attributes:
+      label: What will you use it for?
+    validations:
+      required: true
